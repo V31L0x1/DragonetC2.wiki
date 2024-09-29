@@ -1,5 +1,23 @@
 # DragonetC2 Wiki
 
+<h1 align="center">
+  <br>
+  <a href="https://github.com/V31L0X1/"><img src="https://i.imgur.com/lk8k6L0.png" width=600 weigth=500 alt="Dystopia"></a>
+  <br>
+  Dragonet
+  <br>
+</h1>
+
+<h4 align="center">Dragonet Command and Control</h4>
+
+<p align="center">
+    <img src="https://img.shields.io/badge/Backdoor_Platform-Windows-blue">
+    <img src="https://img.shields.io/badge/Version-2.1.2-blue">
+    <img src="https://img.shields.io/badge/Python-3.8.9-blue">
+</p>
+
+---
+
 Welcome to the DragonetC2 Wiki! This page serves as a comprehensive guide for understanding, setting up, and using the DragonetC2 Discord-based Command and Control (C2) backdoor.
 
 ## Table of Contents

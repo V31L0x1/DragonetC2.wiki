@@ -42,13 +42,13 @@ DragonetC2 offers a wide range of features for remote system control and informa
 To set up DragonetC2, follow these steps:
 
 1. Clone the repository:
-   ```
+   ```bash
    git clone https://github.com/V31L0X1/DragonetC2.git
    cd DragonetC2
    ```
 
 2. Install the required Go dependencies:
-   ```
+   ```bash
    go get github.com/bwmarrin/discordgo
    go get github.com/kbinani/screenshot
    go get github.com/shirou/gopsutil/cpu
@@ -63,14 +63,13 @@ To set up DragonetC2, follow these steps:
 4. Replace `BOT_TOKEN` and `CHANNEL_ID` in `main.go` with your Discord bot token and the ID of the channel you want to use for C2 communication.
 
 5. Build the project:
-   ```
+   ```bash
    go build -ldflags -H=windowsgui
    ```
-6. You the builder.py Python script to automate the above.
-   ```
-   python3 builder.py
-   ```
+6. Use the builder.py Python script to automate the above.
    ```bash
+   python3 builder.py
+   
    [+] > use discord
    [+] > set guild-id <Your Discord Channel-ID>
    [+] > set bot-token <Your Discord Bot Token>

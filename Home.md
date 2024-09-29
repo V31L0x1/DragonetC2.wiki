@@ -66,6 +66,17 @@ To set up DragonetC2, follow these steps:
    ```
    go build -ldflags -H=windowsgui
    ```
+6. You the builder.py Python script to automate the above.
+   ```
+   python3 builder.py
+   ```
+   ```bash
+   [+] > use discord
+   [+] > set guild-id <Your Discord Channel-ID>
+   [+] > set bot-token <Your Discord Bot Token>
+   [+] > show
+   [+] > build
+   ```
 
 ## Configuration
 

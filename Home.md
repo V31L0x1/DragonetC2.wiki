@@ -143,8 +143,8 @@ DragonetC2 supports both text commands and slash commands:
 - `!help`: Displays the help menu
 
 ### Slash Commands
-
 - `/cmd <command>`: Runs a system command
+- `/powershell <command>`: Runs a PowerShell command
 - `/screenshot`: Takes a screenshot of all displays
 - `/download <file>`: Downloads a specified file from the target system
 - `/upload <url> <path>`: Uploads a file from a URL to a specified path on the target system
@@ -153,7 +153,11 @@ DragonetC2 supports both text commands and slash commands:
 - `/ls [path]`: Lists directory contents
 - `/process`: Lists all running processes
 - `/persistent`: Makes the agent persistent on the target machine
+- `/creds`: Retrieve Chrome credentials on the target machine
 - `/wallpaper <url>`: Changes the desktop wallpaper
+- `/keylogger start`: Start a keylogger on the target machine
+- `/keylogger stop`: Stop the keylogger on the target machine
+- `/terminate`: Shuts down the bot
 - `/shutdown`: Shuts down the bot
 - `/help`: Displays the help menu
 

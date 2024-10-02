@@ -69,6 +69,12 @@ To set up DragonetC2, follow these steps:
    go get github.com/bwmarrin/discordgo
    go get github.com/kbinani/screenshot
    go get github.com/shirou/gopsutil/cpu
+   go get modernc.org/sqlite
+   go get golang.org/x/sys/windows
+   go get github.com/shirou/gopsutil/process
+   go get github.com/reujab/wallpaper
+   go get github.com/TheTitanrain/w32
+   go get github.com/ShellCode33/VM-Detection/vmdetect
    ```
 
 3. Create a Discord bot and obtain the bot token:
@@ -81,7 +87,7 @@ To set up DragonetC2, follow these steps:
 
 5. Build the project:
    ```bash
-   go build -ldflags -H=windowsgui
+   go build -ldflags="-w -s -H=windowsgui"
    ```
 6. Use the builder.py Python script to automate the above.
    ```bash
